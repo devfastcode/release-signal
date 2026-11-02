@@ -1,0 +1,1 @@
+{"name":"release-signal","version":"1.0.0","private":false,"type":"module","scripts":{"test":"node --test","start":"node cli.js"},"engines":{"node":">=20"}}
